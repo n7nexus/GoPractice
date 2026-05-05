@@ -1,0 +1,2 @@
+# GoPractice
+Practicing with GoLang
